@@ -1,0 +1,149 @@
+:root {
+    --verde-dartmouth: #00693e;
+    --bege-fundo: #f4f1e8; 
+    --cor-papel: #fffcf5; 
+    --cor-texto: #333;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: var(--bege-fundo);
+    color: var(--cor-texto);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 10px;
+    overflow: hidden; 
+}
+
+.moldura-poster {
+    background-color: var(--cor-papel);
+    width: 100%;
+    max-width: 550px;
+    max-height: 98vh;
+    padding: 25px;
+    border-radius: 5px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    border: 1px solid #e0d8c8;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    position: relative;
+}
+
+header {
+    text-align: center;
+}
+
+header h1 {
+    font-family: 'Playfair Display', serif;
+    color: var(--verde-dartmouth);
+    font-size: 2.2rem;
+}
+
+header h2 {
+    font-family: 'Caveat', cursive;
+    color: #777;
+    font-size: 1.4rem;
+}
+
+.barra-musica {
+    background: rgba(0, 105, 62, 0.05);
+    padding: 8px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border: 1px solid rgba(0, 105, 62, 0.1);
+}
+
+.etiqueta-musica {
+    font-size: 0.75rem;
+    font-weight: bold;
+    color: var(--verde-dartmouth);
+    white-space: nowrap;
+}
+
+.barra-musica iframe {
+    height: 40px;
+    width: 100%;
+    border: none;
+    border-radius: 5px;
+}
+
+.linha-galeria {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.polaroid {
+    background: white;
+    padding: 6px 6px 20px 6px;
+    box-shadow: 2px 4px 10px rgba(0,0,0,0.08);
+    width: 31%;
+    text-align: center;
+}
+
+.polaroid img {
+    width: 100%;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+}
+
+.legenda {
+    font-family: 'Caveat', cursive;
+    font-size: 1rem;
+    color: #444;
+}
+
+.rotacionar-esquerda { transform: rotate(-3deg); }
+.rotacionar-direita { transform: rotate(3deg); }
+
+.caixa-mensagem {
+    text-align: center;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    background: #fff;
+    padding: 15px;
+    border-radius: 4px;
+    border: 1px dashed #ccc;
+}
+
+.caixa-mensagem strong {
+    color: var(--verde-dartmouth);
+}
+
+footer {
+    text-align: center;
+}
+
+#botaoCelebrar {
+    background-color: var(--verde-dartmouth);
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: bold;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#botaoCelebrar:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.1);
+}
+
+.icones {
+    margin-top: 10px;
+    font-size: 1.2rem;
+    letter-spacing: 8px;
+}
